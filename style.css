@@ -1,0 +1,117 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('assets/fonts/Inter-VariableFont_slnt,wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: hsl(0, 0%, 8%);
+    color: hsl(0, 0%, 100%);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+main {
+    display: flex;
+    min-height: 100svh;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.social-card {
+    display: flex;
+    width: 100%;
+    max-width: 384px;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 40px;
+    border-radius: 12px;
+    background-color: hsl(0, 0%, 12%);
+}
+
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    text-align: center;
+}
+
+.profile img {
+    display: block;
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+}
+
+.profile-name-location {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.profile-name {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.profile-location {
+    margin: 0;
+    color: hsl(75, 94%, 57%);
+    font-weight: 700;
+}
+
+.profile-speech {
+    margin: 0;
+}
+
+.social-links {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.social-links a {
+    display: flex;
+    min-height: 45px;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 150ms ease, color 150ms ease;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 8%);
+}
+
+.social-links a:focus-visible {
+    outline: 3px solid hsl(0, 0%, 100%);
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .social-card {
+        padding: 24px;
+    }
+}
